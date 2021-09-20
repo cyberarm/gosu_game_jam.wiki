@@ -3,6 +3,11 @@ Suggested by: @cyberarm
 * Run and Gun
 * Platformer
 * Time
+* Steampunk
+* Hacking
+* Stealth
+* Ruby
+* Cleaning
 
 Suggested by: pric_ss [Discord]
 * Dessert
