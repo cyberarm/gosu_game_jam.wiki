@@ -30,3 +30,15 @@ Suggested by: Detros [Discord]
 * Stealthy
 * Team Tactics
 * Up and Down
+
+Suggested by: @bestguigui
+* Don't Kill Anything
+* Colony
+* Construction
+* Growing
+* It Never Ends
+* Duel
+* Alone
+* Chaos
+* Beyond the Wall
+* Castles
