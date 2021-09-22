@@ -42,3 +42,16 @@ Suggested by: @bestguigui
 * Chaos
 * Beyond the Wall
 * Castles
+
+Suggested by: @D3nX
+- Future
+- Past
+- Racing
+- Perspective
+- Colors
+- Retro
+- Don't Touch
+- Puzzle
+- Winter
+- Summer
+- The Hero is Drunk
