@@ -7,7 +7,7 @@ Join in on the first **Gosu Game Jam!** It has been talked about for over 3 year
 Don't worry if you miss this one, the community will host a jam once every 3 to 4 months going forward.
 
 # RULES
-* Work alone or in a team
+* Work alone or in a team of any size
 * Create a game in a week
 * Use any library or gem as long as it uses Gosu underneath
 * You are free to use 3rd party artwork, music, and audio assets that you have permission to use
