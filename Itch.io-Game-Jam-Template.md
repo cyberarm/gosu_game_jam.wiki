@@ -9,7 +9,7 @@ Don't worry if you miss this one, the community will host a jam once every 3 to 
 # RULES
 * Work alone or in a team of any size
 * Create a game in a week
-* Use any library or gem as long as it uses Gosu underneath
+* Use any library or gem as long as it uses [Gosu](https://libgosu.org) underneath
 * You are free to use 3rd party artwork, music, and audio assets that you have permission to use
 * Use [Ruby](https://rubygems.org/gems/gosu), [MRuby*](https://github.com/cyberarm/mruby-gosu), [Crystal*](https://github.com/gosu/gosu.cr), or [C++](https://github.com/gosu/gosu) to create your game
 * Game must be playable, either pre-compiled or share source code and assets
