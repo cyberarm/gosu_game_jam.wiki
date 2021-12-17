@@ -1,10 +1,6 @@
 ![BANNER IMAGE](https://raw.githubusercontent.com/cyberarm/gosu_game_jam/master/images/png/google_forms_banner.png)
 # ABOUT
-Join in on the first **Gosu Game Jam!** It has been talked about for over 3 years and now its HAPPENING!
-
-[Words!]
-
-Don't worry if you miss this one, the community will host a jam once every 3 to 4 months going forward.
+Join in on the {N}th **Gosu Game Jam!**
 
 # RULES
 * Work alone or in a team of any size
