@@ -2,7 +2,7 @@
 
 # Themes
 0. [Inaugural](https://github.com/cyberarm/gosu_game_jam/wiki/Theme-Ideas-for-Jam-0) — October 2021
-1. [Inaugural](https://github.com/cyberarm/gosu_game_jam/wiki/Theme-Ideas-for-Jam-1) — February 2022
+1. [Second](https://github.com/cyberarm/gosu_game_jam/wiki/Theme-Ideas-for-Jam-1) — February 2022
 
 # Templates
 * [Itch.io Game Jam Template](https://github.com/cyberarm/gosu_game_jam/wiki/Itch.io-Game-Jam-Template)
