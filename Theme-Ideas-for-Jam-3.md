@@ -40,7 +40,6 @@ Suggested by: @bestguigui
 * Duel
 * Alone
 * Beyond the Wall
-* Castles
 
 Suggested by: @D3nX
 - Future
