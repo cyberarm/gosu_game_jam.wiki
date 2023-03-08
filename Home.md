@@ -1,8 +1,10 @@
 ![](https://raw.githubusercontent.com/cyberarm/gosu_game_jam/master/images/png/google_forms_banner.png)
 
 # Themes
-0. [Inaugural](https://github.com/cyberarm/gosu_game_jam/wiki/Theme-Ideas-for-Jam-1) — October 2021 — Chaos
-1. [Second](https://github.com/cyberarm/gosu_game_jam/wiki/Theme-Ideas-for-Jam-2) — February 2022 — ?
+* [Inaugural](https://github.com/cyberarm/gosu_game_jam/wiki/Theme-Ideas-for-Jam-1) — October 2021 — Chaos
+* [Second](https://github.com/cyberarm/gosu_game_jam/wiki/Theme-Ideas-for-Jam-2) — February 2022 — Castles
+* [Third](https://github.com/cyberarm/gosu_game_jam/wiki/Theme-Ideas-for-Jam-2) — August 2022 — Construction
+* [Fourth](https://github.com/cyberarm/gosu_game_jam/wiki/Theme-Ideas-for-Jam-2) — April 2023 — ?
 
 # Templates
 * [Itch.io Game Jam Template](https://github.com/cyberarm/gosu_game_jam/wiki/Itch.io-Game-Jam-Template)
