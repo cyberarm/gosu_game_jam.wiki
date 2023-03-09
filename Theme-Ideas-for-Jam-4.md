@@ -52,3 +52,13 @@ Suggested by: @D3nX
 - Winter
 - Summer
 - The Hero is Drunk
+
+Suggested by: @513ry
+- Maze
+- Canons
+- Asteroids
+- Economy
+- Zoo
+- Rogue
+- Forest
+- Arena
