@@ -62,3 +62,4 @@ Suggested by: @513ry
 - Rogue
 - Forest
 - Arena
+- Board Game
