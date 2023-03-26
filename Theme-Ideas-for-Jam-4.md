@@ -8,6 +8,7 @@ Suggested by: @cyberarm
 * Stealth
 * Ruby
 * Cleaning
+* Couch Game
 
 Suggested by: pric_ss [Discord]
 * Dessert
