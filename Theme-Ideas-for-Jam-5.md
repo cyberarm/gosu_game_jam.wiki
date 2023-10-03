@@ -39,6 +39,17 @@ Suggested by: @bestguigui
 * Duel
 * Alone
 * Beyond the Wall
+* Connected Worlds
+* Day And Night
+* Don't Stop Moving
+* Break The Rules
+* Isolation 
+* Destroy The System
+* Do No Harm 
+* You're Not Supposed To Be Here 
+* Growing
+* Choose A Path
+* Limited Space
 
 Suggested by: @D3nX
 - Future
