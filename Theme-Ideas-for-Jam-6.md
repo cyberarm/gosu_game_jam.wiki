@@ -50,6 +50,8 @@ Suggested by: @bestguigui
 * Growing
 * Choose A Path
 * Limited Space
+* Warehouse
+* Working Simulator
 
 Suggested by: @D3nX
 - Future
