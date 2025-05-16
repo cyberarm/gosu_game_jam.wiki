@@ -8,6 +8,7 @@
 * [Fifth](https://github.com/cyberarm/gosu_game_jam/wiki/Theme-Ideas-for-Jam-5) — October 2023 — Asteroids
 * [Sixth](https://github.com/cyberarm/gosu_game_jam/wiki/Theme-Ideas-for-Jam-6) — March 2024 — Run and Gun
 * [Seventh](https://github.com/cyberarm/gosu_game_jam/wiki/Theme-Ideas-for-Jam-7) — October 2024 — Future
+* [Eighth](https://github.com/cyberarm/gosu_game_jam/wiki/Theme-Ideas-for-Jam-8) — May 2025 — ?
 
 # Templates
 * [Itch.io Game Jam Template](https://github.com/cyberarm/gosu_game_jam/wiki/Itch.io-Game-Jam-Template)
