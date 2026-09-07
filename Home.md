@@ -9,7 +9,7 @@
 * [Sixth](https://github.com/cyberarm/gosu_game_jam/wiki/Theme-Ideas-for-Jam-6) — March 2024 — Run and Gun
 * [Seventh](https://github.com/cyberarm/gosu_game_jam/wiki/Theme-Ideas-for-Jam-7) — October 2024 — Future
 * [Eighth](https://github.com/cyberarm/gosu_game_jam/wiki/Theme-Ideas-for-Jam-8) — May 2025 — You're Not Supposed To Be Here
-* [Nineth](https://github.com/cyberarm/gosu_game_jam/wiki/Theme-Ideas-for-Jam-9) — January 2026 — ?
+* [Nineth](https://github.com/cyberarm/gosu_game_jam/wiki/Theme-Ideas-for-Jam-9) — January 2026 — Growing
 
 # Templates
 * [Itch.io Game Jam Template](https://github.com/cyberarm/gosu_game_jam/wiki/Itch.io-Game-Jam-Template)
